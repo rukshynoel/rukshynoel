@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### 📜 Certifications
-- [My Certificate]([[paste-your-copied-link-here](https://simpli-web.app.link/e/CsRveQVWX8b)](https://simpli-web.app.link/e/CsRveQVWX8b))
+- [My Certificate]([(https://simpli-web.app.link/e/CsRveQVWX8b)](https://simpli-web.app.link/e/CsRveQVWX8b))
