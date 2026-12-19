@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### 📜 Certifications
-- [My Certificate]([(https://simpli-web.app.link/e/CsRveQVWX8b)](https://simpli-web.app.link/e/CsRveQVWX8b))
+- [Introduction to Figma – Simplilearn](https://simpli-web.app.link/e/CsRveQVWX8b)
