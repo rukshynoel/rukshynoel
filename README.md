@@ -16,3 +16,4 @@ Here are some ideas to get you started:
 -->
 ### 📜 Certifications
 - [Introduction to Figma – Simplilearn](https://simpli-web.app.link/e/CsRveQVWX8b)
+- https://simpli-web.app.link/e/BuSaSC6e48b
