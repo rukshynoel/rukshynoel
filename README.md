@@ -17,3 +17,4 @@ Here are some ideas to get you started:
 ### 📜 Certifications
 - Figma Certification by SimpliLearn - (https://simpli-web.app.link/e/CsRveQVWX8b)
 - Power BI Certification by Microsoft - (https://simpli-web.app.link/e/BuSaSC6e48b)
+- Project Management Professional by SimpliLearn - (https://simpli-web.app.link/e/aFGQjm9v48b)
