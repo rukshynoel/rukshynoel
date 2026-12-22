@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### 📜 Certifications
-- [Introduction to Figma – Simplilearn](https://simpli-web.app.link/e/CsRveQVWX8b)
-- [Power BI for Beginners – Microsoft]((https://simpli-web.app.link/e/BuSaSC6e48b)
+- Figma Completion Certification by SimpliLearn - (https://simpli-web.app.link/e/CsRveQVWX8b)
+- Power BI Completion Certification by Microsoft - ((https://simpli-web.app.link/e/BuSaSC6e48b)
