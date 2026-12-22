@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 -->
 ### 📜 Certifications
 - Figma Completion Certification by SimpliLearn - (https://simpli-web.app.link/e/CsRveQVWX8b)
-- Power BI Completion Certification by Microsoft - ((https://simpli-web.app.link/e/BuSaSC6e48b)
+- Power BI Completion Certification by Microsoft - (https://simpli-web.app.link/e/BuSaSC6e48b)
