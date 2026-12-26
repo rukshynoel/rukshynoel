@@ -18,3 +18,4 @@ Here are some ideas to get you started:
 - Figma Certification by SimpliLearn - (https://simpli-web.app.link/e/CsRveQVWX8b)
 - Power BI Certification by Microsoft - (https://simpli-web.app.link/e/BuSaSC6e48b)
 - Project Management Professional by SimpliLearn - (https://simpli-web.app.link/e/aFGQjm9v48b)
+- AI Fluency: Framework and foundations by Claude Academy - (https://academy.claude.com/verify/736ea571c4c01bef624dce1ad3731ff2)
