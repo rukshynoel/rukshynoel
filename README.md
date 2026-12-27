@@ -22,3 +22,6 @@ Here are some ideas to get you started:
 - Claude 101 by Claude Academy - (https://academy.claude.com/verify/af03c200bd4a4066a9dfbe8c275dbf5c)
 - Claude Code 101 by Claude Academy - (https://academy.claude.com/verify/14298df89e5ef613bf42da379aaf6ea1)
 - Introduction to Claude Cowork by Claude Academy - (https://academy.claude.com/verify/22be56799ec300e32339882546516de6)
+- Introduction to Claude Tag by Claude Academy - (https://academy.claude.com/verify/6f585bf393d4ed97ac3f2c30a294c2ff)
+- 
+
