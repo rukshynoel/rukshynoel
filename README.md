@@ -27,5 +27,6 @@ Here are some ideas to get you started:
 - Claude Code in action by Claude Academy - (https://academy.claude.com/verify/0263cde9f0339a19dbbf0224ce31296b)
 - Introduction to Data Science by SimpliLearn - (https://simpli-web.app.link/e/N2BOo69fd9b)
 - Cybersecurity in Healthcare by SimpliLearn - (https://simpli-web.app.link/e/UjLjCy4id9b)
+- Canva For Beginners by SimpliLearn - (https://simpli-web.app.link/e/1ZVFNrmod9b)
   
 
