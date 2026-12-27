@@ -25,4 +25,5 @@ Here are some ideas to get you started:
 - Introduction to Claude Tag by Claude Academy - (https://academy.claude.com/verify/6f585bf393d4ed97ac3f2c30a294c2ff)
 - Claude Platform 101 by Claude Academy - (https://academy.claude.com/verify/9c0629a6ec4401a78823cc4e21126caa)
 - Claude Code in action by Claude Academy - (https://academy.claude.com/verify/0263cde9f0339a19dbbf0224ce31296b)
+- Introduction to Data Science by SimpliLearn - (https://simpli-web.app.link/e/N2BOo69fd9b)
 
