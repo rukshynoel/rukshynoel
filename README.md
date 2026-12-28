@@ -33,6 +33,8 @@ Here are some ideas to get you started:
 - Data Storytelling Basics by HP - (https://www.life-global.org/certificate/c8477a0d-525b-47f8-b76a-93572251a4d9)
 - Artificial Intelligence for Business by SimpliLearn - (https://simpli-web.app.link/e/xx6S5DRwe9b)
 - Business Email by HP - (https://www.life-global.org/certificate/5a55c109-8f53-44b5-a1cb-9a36b23f0d37)
+- Strategic Planning in theAI Age by HP - (https://www.life-global.org/certificate/48aff8fa-0b99-4433-a8b0-5dce8f9f1229)
+  
 
   
 
