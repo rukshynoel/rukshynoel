@@ -30,5 +30,6 @@ Here are some ideas to get you started:
 - Canva For Beginners by SimpliLearn - (https://simpli-web.app.link/e/1ZVFNrmod9b)
 - Basics of Snapchat Marketing by SimpliLearn - (https://simpli-web.app.link/e/WerELlobe9b)
 - AI Agents for Beginners by SimpliLearn - (https://simpli-web.app.link/e/Yz1Ngrgee9b)
+- Data Storytelling Basics by HP - (https://www.life-global.org/certificate/c8477a0d-525b-47f8-b76a-93572251a4d9)
   
 
