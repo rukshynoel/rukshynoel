@@ -32,6 +32,7 @@ Here are some ideas to get you started:
 - AI Agents for Beginners by SimpliLearn - (https://simpli-web.app.link/e/Yz1Ngrgee9b)
 - Data Storytelling Basics by HP - (https://www.life-global.org/certificate/c8477a0d-525b-47f8-b76a-93572251a4d9)
 - Artificial Intelligence for Business by SimpliLearn - (https://simpli-web.app.link/e/xx6S5DRwe9b)
+- Business Email by HP - (https://www.life-global.org/certificate/5a55c109-8f53-44b5-a1cb-9a36b23f0d37)
 
   
 
