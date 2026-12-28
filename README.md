@@ -29,5 +29,6 @@ Here are some ideas to get you started:
 - Cybersecurity in Healthcare by SimpliLearn - (https://simpli-web.app.link/e/UjLjCy4id9b)
 - Canva For Beginners by SimpliLearn - (https://simpli-web.app.link/e/1ZVFNrmod9b)
 - Basics of Snapchat Marketing by SimpliLearn - (https://simpli-web.app.link/e/WerELlobe9b)
+- AI Agents for Beginners by SimpliLearn - (https://simpli-web.app.link/e/Yz1Ngrgee9b)
   
 
