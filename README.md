@@ -35,6 +35,8 @@ Here are some ideas to get you started:
 - Business Email by HP - (https://www.life-global.org/certificate/5a55c109-8f53-44b5-a1cb-9a36b23f0d37)
 - Strategic Planning in theAI Age by HP - (https://www.life-global.org/certificate/48aff8fa-0b99-4433-a8b0-5dce8f9f1229)
 - Cash Flow by HP - (https://www.life-global.org/certificate/abe65a67-aa83-41c5-9b36-fd304d623738)
+- Git Training by SimpliLearn - (https://simpli-web.app.link/e/8v6kx9PKf9b)
+  
   
 
   
