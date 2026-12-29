@@ -37,6 +37,7 @@ Here are some ideas to get you started:
 - Cash Flow by HP - (https://www.life-global.org/certificate/abe65a67-aa83-41c5-9b36-fd304d623738)
 - Git Training by SimpliLearn - (https://simpli-web.app.link/e/8v6kx9PKf9b)
 - Introduction to Cybersecurity Awareness by HP - (https://www.life-global.org/certificate/f864e5f3-6580-4517-ad56-8f18857ff91e)
+- Data Science & Analytics by HP - (https://www.life-global.org/certificate/47eca1d0-f225-457a-b294-14b133001b8e)
   
   
   
