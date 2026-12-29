@@ -41,6 +41,7 @@ Here are some ideas to get you started:
 - Agile Project Management by HP - (https://www.life-global.org/certificate/7c027bf4-c130-4b35-8a44-fcee07ed77df)
 - Effective Business Websites by HP - (https://www.life-global.org/certificate/a4a8a507-be59-4b4e-9977-54ddd9cba4d7)
 - Critical Thinking in the AI Era by HP - (https://www.life-global.org/certificate/88b38a0a-9a6e-4f15-960f-4cfadc6c0c7e)
+- Introduction to Digital Business Skills by HP - (https://www.life-global.org/certificate/e85eaee1-fb4f-4144-8068-34ecc0305199)
   
   
   
