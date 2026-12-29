@@ -39,6 +39,7 @@ Here are some ideas to get you started:
 - Introduction to Cybersecurity Awareness by HP - (https://www.life-global.org/certificate/f864e5f3-6580-4517-ad56-8f18857ff91e)
 - Data Science & Analytics by HP - (https://www.life-global.org/certificate/47eca1d0-f225-457a-b294-14b133001b8e)
 - Agile Project Management by HP - (https://www.life-global.org/certificate/7c027bf4-c130-4b35-8a44-fcee07ed77df)
+- Effective Business Websites by HP - (https://www.life-global.org/certificate/a4a8a507-be59-4b4e-9977-54ddd9cba4d7)
   
   
   
