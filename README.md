@@ -43,6 +43,7 @@ Here are some ideas to get you started:
 - Critical Thinking in the AI Era by HP - (https://www.life-global.org/certificate/88b38a0a-9a6e-4f15-960f-4cfadc6c0c7e)
 - Introduction to Digital Business Skills by HP - (https://www.life-global.org/certificate/e85eaee1-fb4f-4144-8068-34ecc0305199)
 - AI for Business Professionals by HP - (https://www.life-global.org/certificate/839b0d44-3a7f-406a-ba67-33a3ee977e83)
+- AI for Beginners - (https://www.life-global.org/certificate/3264cc01-d4d9-4809-991e-c48286f7f3af)
   
   
   
