@@ -45,6 +45,7 @@ Here are some ideas to get you started:
 - AI for Business Professionals by HP - (https://www.life-global.org/certificate/839b0d44-3a7f-406a-ba67-33a3ee977e83)
 - AI for Beginners - (https://www.life-global.org/certificate/3264cc01-d4d9-4809-991e-c48286f7f3af)
 - Customer Experience (CX) for Business Success by HP - (https://www.life-global.org/certificate/9b36fd5b-c862-4ade-9f1f-37de84f57e75)
+- Basics of Finance by HP - (https://www.life-global.org/certificate/b3e97d5f-08f0-4a86-8a7e-ef3e2ec56df4)
   
   
   
