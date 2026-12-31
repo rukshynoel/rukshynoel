@@ -49,6 +49,9 @@ Here are some ideas to get you started:
 - Build an MCP server by Claude Academy - (https://academy.claude.com/verify/35bc2f50da8c6d978e5f798b40980a5b)
 - Model Context Protocol : Advanced Topics by Claude Academy - (https://academy.claude.com/verify/83bee8411a47761fdc83d0f950b87cab)
 - Introduction to Model Context Protocol by Claude Academy - (https://academy.claude.com/verify/b62925556d4e6e69a12ed3eb9974cfbf)
+- Child Rights Toolkit: Integrating Child Rights in International Partnerships by UNICEF through Agora - (2073231509DN)
+
+
   
   
   
