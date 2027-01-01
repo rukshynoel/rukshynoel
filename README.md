@@ -51,6 +51,7 @@ Here are some ideas to get you started:
 - Introduction to Model Context Protocol by Claude Academy - (https://academy.claude.com/verify/b62925556d4e6e69a12ed3eb9974cfbf)
 - Child Rights Toolkit: Integrating Child Rights in International Partnerships by UNICEF through Agora - (https://agora.unicef.org/pluginfile.php/1/tool_certificate/issues/1798698915/2073231509DN.pdf)
 - Building with the Claude API by Claude Academy - (https://academy.claude.com/verify/584f78c76ee01854e703aab739bd2f74)
+- Tool use with the Messages API by Claude Academy - (https://academy.claude.com/verify/a71367a3b098f698854a6fd2209a6e00)
 
 
   
